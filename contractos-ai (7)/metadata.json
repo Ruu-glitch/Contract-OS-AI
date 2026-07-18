@@ -1,0 +1,8 @@
+{
+  "name": "ContractOS AI",
+  "description": "An intelligent Contract Intelligence & Monitoring Platform that converts legal agreements into actionable dashboards for tracking renewals, payment obligations, legal risks, and standardizing commercial terms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
